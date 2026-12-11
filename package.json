@@ -1,0 +1,25 @@
+{
+  "name": "notenest",
+  "version": "1.0.0",
+  "description": "NoteNest - Smart Note Taking Application with real-time Socket.IO synchronization, Markdown preview, and PDF/Markdown export.",
+  "scripts": {
+    "install:all": "npm install --prefix server && npm install --prefix client",
+    "build": "npm install --prefix server && npm install --prefix client && npm run build --prefix client",
+    "start": "node server/index.js",
+    "dev:server": "npm run dev --prefix server",
+    "dev:client": "npm run dev --prefix client",
+    "seed": "node server/seed.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "notes",
+    "markdown",
+    "react",
+    "express",
+    "mongodb",
+    "socket.io"
+  ],
+  "license": "MIT"
+}
